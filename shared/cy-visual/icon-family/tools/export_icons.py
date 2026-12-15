@@ -20,6 +20,7 @@ SOURCES = {
     "CVT": ("CYConverter", "converter", "#F09D03"),
     "CAL": ("CYTriplicateCalculator", "tri-invoice-calc", "#FD4944"),
     "PRC": ("CYPriceDesk", "price-desk", "#0F5E73"),
+    "IMG": ("CYImageStudio", "image-studio", "#C7247A"),
 }
 
 

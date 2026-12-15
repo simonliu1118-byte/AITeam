@@ -1067,6 +1067,123 @@
           ]
         ]
       }
+    },
+    "IMG": {
+      "app": "CYImageStudio",
+      "folder": "image-studio",
+      "accent": "#C7247A",
+      "svg": {
+        "bytes": 1999,
+        "sha256": "5896ae3b8a0f4a858875ff6f83266aa13e7328088c9857741a0f886233edbeac",
+        "git_blob_sha1": "aa1b78f12014194d52e37f807b1151c21c418a75"
+      },
+      "png": {
+        "16": {
+          "bytes": 634,
+          "sha256": "714f093add8527ccba87ee9458390a3528ac1d62ee9d224c4f0c4892f1a52aab",
+          "git_blob_sha1": "60468e1827fb99b1e3e842c6feb1c38960a8893b",
+          "dimensions": [
+            16,
+            16
+          ],
+          "mode": "RGBA"
+        },
+        "24": {
+          "bytes": 1093,
+          "sha256": "93aed05d615b66381b7f38edcfa3a9033bfde92d97d5865e727505943a26a6da",
+          "git_blob_sha1": "7413af958c5da3d1be8b84fb42c0cd4e5327b919",
+          "dimensions": [
+            24,
+            24
+          ],
+          "mode": "RGBA"
+        },
+        "32": {
+          "bytes": 1481,
+          "sha256": "98e96d74f7ea72822f2edfeaaaee153618fa7e62bc86259daa6aab4e0f1ebc48",
+          "git_blob_sha1": "afae1a77e02bb5afce4e53f6d146f76e19ee7a8a",
+          "dimensions": [
+            32,
+            32
+          ],
+          "mode": "RGBA"
+        },
+        "48": {
+          "bytes": 2356,
+          "sha256": "b86a937f5ec6d5953b325973147d85f08e63405e3bd86a19331ff06dad092d5d",
+          "git_blob_sha1": "a9a0d7fc7d3c6881e35947071a541f65112ea188",
+          "dimensions": [
+            48,
+            48
+          ],
+          "mode": "RGBA"
+        },
+        "64": {
+          "bytes": 3117,
+          "sha256": "c5b8ac75dbe2ecea00ebedd507075441db7e092f7dfa3a825ec0fe5fb822ed3f",
+          "git_blob_sha1": "1e898bb4a2adf1aadcb8625d306ab67c4b725a43",
+          "dimensions": [
+            64,
+            64
+          ],
+          "mode": "RGBA"
+        },
+        "128": {
+          "bytes": 6449,
+          "sha256": "89c0a9e9e3918bde7d1e1554edc589b7dfd5fb9426144767d5c57a2d510b1758",
+          "git_blob_sha1": "fda621ac3b11ca1deb9c135d776681ee0368881c",
+          "dimensions": [
+            128,
+            128
+          ],
+          "mode": "RGBA"
+        },
+        "256": {
+          "bytes": 13601,
+          "sha256": "675cdf8b7a08a2f0cb4dc29646ee85f66efce235323fbd53370e89c6b1fa87cc",
+          "git_blob_sha1": "c07d51709084a6a2fd4bf89853e78f31c17c8fad",
+          "dimensions": [
+            256,
+            256
+          ],
+          "mode": "RGBA"
+        }
+      },
+      "ico": {
+        "bytes": 28849,
+        "sha256": "a7d859d70effff66204e15551679c52b0974568e27fe2a1aedb3afad54b82e46",
+        "git_blob_sha1": "ee48bce207348f203594a73a03d808c5e6e3c332",
+        "entries": [
+          [
+            16,
+            16
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            256,
+            256
+          ]
+        ]
+      }
     }
   }
 }
